@@ -1,23 +1,23 @@
 {
   "latest": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T04:12:21.872738",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T03:20:17.574086",
     "sectors": {
       "nasdaq": {
-        "index": 13.1,
-        "interpretation": "🔵 极度冷清 — 小白沉默不语，可能是市场底部信号",
+        "index": 24.6,
+        "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
         "details": {
-          "total_posts": 34,
-          "valid_posts": 34,
+          "total_posts": 50,
+          "valid_posts": 50,
           "spam_posts": 0,
           "newbie_posts": 6,
-          "pure_newbie": 0,
-          "newbie_ratio": 17.6,
-          "avg_newbie_score": 24.0,
-          "avg_sentiment": 0.0,
-          "purity_signal": 0.0,
-          "activity": 42.5,
-          "mom_buy_index": 21.4,
+          "pure_newbie": 1,
+          "newbie_ratio": 12.0,
+          "avg_newbie_score": 29.3,
+          "avg_sentiment": 50.0,
+          "purity_signal": 16.7,
+          "activity": 62.5,
+          "mom_buy_index": 21.5,
           "mom_sell_index": 0.0,
           "buy_sell_ratio": 2.0,
           "buy_count": 2,
@@ -25,135 +25,59 @@
         },
         "top_newbie_posts": [
           {
-            "title": "听说要跌停了，我准备买点",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809917103.html",
-            "timestamp": "12-15 11:59",
-            "score": 34.0,
-            "level": "中间派",
-            "reasoning": "帖子「听说要跌停了，我准备买点...」 命中1个小信号: 跟风行为(6分)。 综合得分34.0分， 判定为「中间派」 (置信度: low)。",
+            "title": "跌8个点行不行？",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810379477.html",
+            "timestamp": "12-16 10:31",
+            "score": 58.0,
+            "level": "纯小白",
+            "reasoning": "帖子「跌8个点行不行？...」 命中1个小信号: 决策依赖(7分)。 标题极短+情绪化，典型小白特征 以问句结尾，在寻求答案 综合得分58.0分， 判定为「纯小白」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
-              "「跟风行为」提及跟别人买/听说/博主推荐/朋友说 (命中: 听说)"
+              "「决策依赖」请求他人替自己做投资决策（该不该/要不要/能不能） (命中: 行不行)"
             ]
           },
           {
-            "title": "不跌三个点不加仓",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809853918.html",
-            "timestamp": "12-15 11:21",
-            "score": 22.0,
+            "title": "又要暴跌了吗？",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810368091.html",
+            "timestamp": "12-16 10:24",
+            "score": 30.0,
             "level": "中间派",
-            "reasoning": "帖子「不跌三个点不加仓...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": []
-          },
-          {
-            "title": "溢价这么高还买？哈哈",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809891798.html",
-            "timestamp": "12-15 11:21",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「溢价这么高还买？哈哈...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "跟着大盘涨跌的",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809868315.html",
-            "timestamp": "12-15 11:13",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「跟着大盘涨跌的...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "明天低开继续跌",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809652517.html",
-            "timestamp": "12-15 06:59",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「明天低开继续跌...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "只买不卖、逢跌加仓便是",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809541503.html",
-            "timestamp": "12-15 00:07",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「只买不卖、逢跌加仓便是...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": []
-          }
-        ],
-        "latest_posts": [
-          {
-            "title": "听说要跌停了，我准备买点",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809917103.html",
-            "timestamp": "12-15 11:59",
-            "score": 34.0,
-            "level": "中间派",
-            "reasoning": "帖子「听说要跌停了，我准备买点...」 命中1个小信号: 跟风行为(6分)。 综合得分34.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": [
-              "「跟风行为」提及跟别人买/听说/博主推荐/朋友说 (命中: 听说)"
-            ]
-          },
-          {
-            "title": "人类有史以来最大的垃圾，再也不碰",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809863306.html",
-            "timestamp": "12-15 11:57",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「人类有史以来最大的垃圾，再也不碰...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "做好低吸准备跟单盈亏自负日内T+0",
-            "url": "https://guba.eastmoney.com/news,sz159502,1809686507.html",
-            "timestamp": "12-15 11:46",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「做好低吸准备跟单盈亏自负日内T+0...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「又要暴跌了吗？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": -1.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "低开杀溢价今天！最近别玩了",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809780595.html",
-            "timestamp": "12-15 11:41",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「低开杀溢价今天！最近别玩了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
+            "title": "期货大涨你大跌，一点。",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810437355.html",
+            "timestamp": "12-16 11:12",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「期货大涨你大跌，一点。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": -1.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
+            "title": "我卖房抄底了",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810403015.html",
+            "timestamp": "12-16 10:47",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「我卖房抄底了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 1.0,
+            "intent": "buy",
+            "intent_label": "🟢 买入",
+            "key_signals": []
+          },
+          {
             "title": "不跌三个点不加仓",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809853918.html",
-            "timestamp": "12-15 11:21",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810389842.html",
+            "timestamp": "12-16 10:46",
             "score": 22.0,
             "level": "中间派",
             "reasoning": "帖子「不跌三个点不加仓...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
@@ -163,36 +87,112 @@
             "key_signals": []
           },
           {
-            "title": "溢价这么高还买？哈哈",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809891798.html",
-            "timestamp": "12-15 11:21",
+            "title": "今天理论下跌3％",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810212398.html",
+            "timestamp": "12-16 09:20",
             "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「溢价这么高还买？哈哈...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「今天理论下跌3％...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
-          },
+          }
+        ],
+        "latest_posts": [
           {
-            "title": "拉币的溢价",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809887510.html",
-            "timestamp": "12-15 11:16",
+            "title": "不像你想的那样吧",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810443746.html",
+            "timestamp": "12-16 11:15",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「拉币的溢价...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「不像你想的那样吧...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "跟着大盘涨跌的",
-            "url": "https://guba.eastmoney.com/news,sz159941,1809868315.html",
-            "timestamp": "12-15 11:13",
+            "title": "期货大涨你大跌，一点。",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810437355.html",
+            "timestamp": "12-16 11:12",
             "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「跟着大盘涨跌的...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「期货大涨你大跌，一点。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": -1.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "硬拉溢价，太孙子了",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810437425.html",
+            "timestamp": "12-16 11:11",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「硬拉溢价，太孙子了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "贼恶心",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810437370.html",
+            "timestamp": "12-16 11:11",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「贼恶心...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "折价率都快20了，这么受欢迎",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810433964.html",
+            "timestamp": "12-16 11:11",
+            "score": 0,
+            "level": "专业投资者",
+            "reasoning": "帖子「折价率都快20了，这么受欢迎...」 命中1个专业信号: 专业术语(-5分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "「专业术语」使用PE/PB/ROE/基本面/技术面/估值等专业词汇 (命中: 折价)"
+            ]
+          },
+          {
+            "title": "这要是拉红就热闹了",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810429636.html",
+            "timestamp": "12-16 11:07",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「这要是拉红就热闹了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "我也不知道你这是怎么了？",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810426813.html",
+            "timestamp": "12-16 11:05",
+            "score": 18.0,
+            "level": "偏专业",
+            "reasoning": "帖子「我也不知道你这是怎么了？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "纳指腰斩都不怕，到时候溢价100%",
+            "url": "https://guba.eastmoney.com/news,sz159941,1810399998.html",
+            "timestamp": "12-16 11:05",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「纳指腰斩都不怕，到时候溢价100%...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -201,170 +201,185 @@
         ]
       },
       "gold": {
-        "index": 28.5,
-        "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+        "index": 0.0,
+        "interpretation": "🔵 极度冷清 — 小白沉默不语，可能是市场底部信号",
         "details": {
-          "total_posts": 20,
-          "valid_posts": 20,
+          "total_posts": 21,
+          "valid_posts": 21,
           "spam_posts": 0,
-          "newbie_posts": 1,
+          "newbie_posts": 0,
           "pure_newbie": 0,
-          "newbie_ratio": 5.0,
-          "avg_newbie_score": 26.0,
-          "avg_sentiment": 100.0,
-          "purity_signal": 0.0,
-          "activity": 25.0,
-          "mom_buy_index": 56.3,
+          "newbie_ratio": 0.0,
+          "avg_newbie_score": 0.0,
+          "avg_sentiment": 0.0,
+          "purity_signal": 0,
+          "activity": 26.2,
+          "mom_buy_index": 0.0,
           "mom_sell_index": 0.0,
-          "buy_sell_ratio": 1.0,
-          "buy_count": 1,
+          "buy_sell_ratio": 0.0,
+          "buy_count": 0,
           "sell_count": 0
         },
-        "top_newbie_posts": [
-          {
-            "title": "震荡市别硬赌单边！560570红利打底防守，科技冲弹性，攻守两手抓，不用二选一~",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809760829.html",
-            "timestamp": "12-15 10:39",
-            "score": 26.0,
-            "level": "中间派",
-            "reasoning": "帖子「震荡市别硬赌单边！560570红利打底防守，科技冲弹性，攻守两手抓，不用二选一~...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲)"
-            ]
-          }
-        ],
+        "top_newbie_posts": [],
         "latest_posts": [
           {
-            "title": "针对我是吧",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809929619.html",
-            "timestamp": "12-15 12:05",
-            "score": 10.0,
+            "title": "这个位置还想追吗？",
+            "url": "https://guba.eastmoney.com/news,sh518880,1810439202.html",
+            "timestamp": "12-16 11:13",
+            "score": 18.0,
             "level": "偏专业",
-            "reasoning": "帖子「针对我是吧...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「这个位置还想追吗？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "12月15【债市午盘】今天股市下跌，债市有涨有跌，利率债晴天，债市高位震荡？！",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809927374.html",
-            "timestamp": "12-15 12:05",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「12月15【债市午盘】今天股市下跌，债市有涨有跌，利率债晴天，债市高位震荡？！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "为啥突然异动",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809850984.html",
-            "timestamp": "12-15 11:54",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「为啥突然异动...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "12月14【今日债市收评】今天股市有涨有跌，债市上涨，双债晴天，债基收大蛋！",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809555326.html",
-            "timestamp": "12-15 10:46",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「12月14【今日债市收评】今天股市有涨有跌，债市上涨，双债晴天，债基收大蛋！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "震荡市别硬赌单边！560570红利打底防守，科技冲弹性，攻守两手抓，不用二选一~",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809760829.html",
-            "timestamp": "12-15 10:39",
-            "score": 26.0,
-            "level": "中间派",
-            "reasoning": "帖子「震荡市别硬赌单边！560570红利打底防守，科技冲弹性，攻守两手抓，不用二选一~...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
             "intent": "buy",
             "intent_label": "🟢 买入",
+            "key_signals": []
+          },
+          {
+            "title": "全仓0.5个点，知足了，纯投机超短线，你可以跌了，哈哈",
+            "url": "https://guba.eastmoney.com/news,sh518880,1810426658.html",
+            "timestamp": "12-16 11:12",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「全仓0.5个点，知足了，纯投机超短线，你可以跌了，哈哈...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "我是这么操作这只ETF的，欢迎股友一起讨论",
+            "url": "https://guba.eastmoney.com/news,yyhd,1810428265.html",
+            "timestamp": "12-16 11:11",
+            "score": 0,
+            "level": "专业投资者",
+            "reasoning": "帖子「我是这么操作这只ETF的，欢迎股友一起讨论...」 命中1个专业信号: 专业术语(-5分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
             "key_signals": [
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲)"
+              "「专业术语」使用PE/PB/ROE/基本面/技术面/估值等专业词汇 (命中: ETF)"
             ]
           },
           {
-            "title": "又开启阴跌模式明年3月就是被套一周年了",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809749556.html",
-            "timestamp": "12-15 10:29",
+            "title": "清仓图个省心",
+            "url": "https://guba.eastmoney.com/news,sh518880,1810417478.html",
+            "timestamp": "12-16 11:06",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「又开启阴跌模式明年3月就是被套一周年了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「清仓图个省心...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "sell",
             "intent_label": "🔴 卖出",
             "key_signals": []
           },
           {
-            "title": "买了一段时间了，今天想起来晒一下",
-            "url": "https://guba.eastmoney.com/news,yyhd,1809667326.html",
-            "timestamp": "12-15 10:12",
+            "title": "一次错误的选择，换来一年的抑郁",
+            "url": "https://guba.eastmoney.com/news,sh518880,1810374460.html",
+            "timestamp": "12-16 10:58",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「买了一段时间了，今天想起来晒一下...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": []
-          },
-          {
-            "title": "12月14【债市午盘】今天股市涨多跌少，债市上涨，双债晴天，债市连续上涨？！",
-            "url": "https://guba.eastmoney.com/news,sh518880,1809387443.html",
-            "timestamp": "12-15 10:03",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「12月14【债市午盘】今天股市涨多跌少，债市上涨，双债晴天，债市连续上涨？！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「一次错误的选择，换来一年的抑郁...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
+          },
+          {
+            "title": "还是黄金靠谱",
+            "url": "https://guba.eastmoney.com/news,sh518880,1810387494.html",
+            "timestamp": "12-16 10:45",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「还是黄金靠谱...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "我若是截个图给你们看，我可以当你们的黄金老师。毕竟我战胜93%的股民。",
+            "url": "https://guba.eastmoney.com/news,sh518880,1810143661.html",
+            "timestamp": "12-16 10:36",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「我若是截个图给你们看，我可以当你们的黄金老师。毕竟我战胜93%的股民。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "无底洞做T太谨慎了，9.976回不了本",
+            "url": "https://guba.eastmoney.com/news,sh518880,1810341811.html",
+            "timestamp": "12-16 10:16",
+            "score": 0.3999999999999986,
+            "level": "专业投资者",
+            "reasoning": "帖子「无底洞做T太谨慎了，9.976回不了本...」 命中1个专业信号: 风险意识(-3分)。 综合得分0.3999999999999986分， 判定为「专业投资者」 (置信度: low)。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "「风险意识」明确提及风险/仅供参考/不构成建议 (命中: 谨慎)"
+            ]
           }
         ]
       },
       "cpo": {
-        "index": 17.3,
+        "index": 19.2,
         "interpretation": "🔵 极度冷清 — 小白沉默不语，可能是市场底部信号",
         "details": {
-          "total_posts": 84,
-          "valid_posts": 84,
+          "total_posts": 104,
+          "valid_posts": 104,
           "spam_posts": 0,
-          "newbie_posts": 11,
+          "newbie_posts": 23,
           "pure_newbie": 0,
-          "newbie_ratio": 13.1,
-          "avg_newbie_score": 26.4,
-          "avg_sentiment": 27.3,
+          "newbie_ratio": 22.1,
+          "avg_newbie_score": 27.6,
+          "avg_sentiment": 17.4,
           "purity_signal": 0.0,
           "activity": 100,
-          "mom_buy_index": 18.3,
-          "mom_sell_index": 8.8,
-          "buy_sell_ratio": 3.0,
-          "buy_count": 3,
-          "sell_count": 1
+          "mom_buy_index": 0.0,
+          "mom_sell_index": 20.4,
+          "buy_sell_ratio": 0.0,
+          "buy_count": 0,
+          "sell_count": 6
         },
         "top_newbie_posts": [
           {
-            "title": "0.394加，0.405T出来。挂上睡觉，能不能成听天由命，看着烦。",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809797910.html",
-            "timestamp": "12-15 10:08",
+            "title": "卖飞了。割肉了！！！！",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810404822.html",
+            "timestamp": "12-16 10:55",
+            "score": 42.0,
+            "level": "偏小白",
+            "reasoning": "帖子「卖飞了。割肉了！！！！...」 命中1个小信号: 情绪恐慌(5分)。 标题极短+情绪化，典型小白特征 综合得分42.0分， 判定为「偏小白」 (置信度: low)。",
+            "sentiment": -1.0,
+            "intent": "sell",
+            "intent_label": "🔴 卖出",
+            "key_signals": [
+              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 割肉)"
+            ]
+          },
+          {
+            "title": "后悔买你看看半导体",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810276291.html",
+            "timestamp": "12-16 10:01",
+            "score": 42.0,
+            "level": "偏小白",
+            "reasoning": "帖子「后悔买你看看半导体...」 命中1个小信号: 情绪恐慌(5分)。 标题极短+情绪化，典型小白特征 综合得分42.0分， 判定为「偏小白」 (置信度: low)。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 后悔)"
+            ]
+          },
+          {
+            "title": "看看今天能不能过了422，那空间就打开了。",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810407172.html",
+            "timestamp": "12-16 11:16",
             "score": 38.0,
             "level": "偏小白",
-            "reasoning": "帖子「0.394加，0.405T出来。挂上睡觉，能不能成听天由命，看着烦。...」 命中1个小信号: 决策依赖(7分)。 综合得分38.0分， 判定为「偏小白」 (置信度: low)。",
+            "reasoning": "帖子「看看今天能不能过了422，那空间就打开了。...」 命中1个小信号: 决策依赖(7分)。 综合得分38.0分， 判定为「偏小白」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -373,188 +388,174 @@
             ]
           },
           {
-            "title": "我半导体卖了，怎么买了你这个飞舞",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809886401.html",
-            "timestamp": "12-15 11:14",
+            "title": "有没有大佬帮我预测一下，我0.5的本什么时候才能回本呀",
+            "url": "https://guba.eastmoney.com/news,sh515880,1791055451.html",
+            "timestamp": "12-16 09:53",
             "score": 34.0,
             "level": "中间派",
-            "reasoning": "帖子「我半导体卖了，怎么买了你这个飞舞...」 命中1个小信号: 知识求助(6分)。 综合得分34.0分， 判定为「中间派」 (置信度: low)。",
+            "reasoning": "帖子「有没有大佬帮我预测一下，我0.5的本什么时候才能回本呀...」 命中1个小信号: 知识求助(6分)。 综合得分34.0分， 判定为「中间派」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
-              "「知识求助」在问基础问题（怎么买/在哪看/什么意思） (命中: 怎么买)"
+              "「知识求助」在问基础问题（怎么买/在哪看/什么意思） (命中: 大佬)"
             ]
           },
           {
-            "title": "才跌这么点？",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809797274.html",
-            "timestamp": "12-15 10:04",
+            "title": "0.419卖了一半，跌怕了",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810445283.html",
+            "timestamp": "12-16 11:17",
             "score": 30.0,
             "level": "中间派",
-            "reasoning": "帖子「才跌这么点？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「0.419卖了一半，跌怕了...」 命中1个小信号: 情绪恐慌(5分)。 综合得分30.0分， 判定为「中间派」 (置信度: low)。",
             "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
+            "intent": "sell",
+            "intent_label": "🔴 卖出",
+            "key_signals": [
+              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 怕了)"
+            ]
           },
           {
-            "title": "今天跌停有抄底的兄弟吗？",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809689046.html",
-            "timestamp": "12-15 09:20",
+            "title": "惊弓之鸟，别后悔。",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810440641.html",
+            "timestamp": "12-16 11:14",
             "score": 30.0,
             "level": "中间派",
-            "reasoning": "帖子「今天跌停有抄底的兄弟吗？...」 命中1个小信号: 短期思维(3分)。 以问句结尾，在寻求答案 综合得分30.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「短期思维」关注明天/后天/今天涨跌，非长期视角 (命中: 今天跌)"
-            ]
-          },
-          {
-            "title": "中际暗盘红了冲啊",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809754614.html",
-            "timestamp": "12-15 09:46",
-            "score": 26.0,
-            "level": "中间派",
-            "reasoning": "帖子「中际暗盘红了冲啊...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲)"
-            ]
-          },
-          {
-            "title": "快卖我最近一直在吸爽",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809905632.html",
-            "timestamp": "12-15 12:00",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「快卖我最近一直在吸爽...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「惊弓之鸟，别后悔。...」 命中1个小信号: 情绪恐慌(5分)。 综合得分30.0分， 判定为「中间派」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
-            "key_signals": []
+            "key_signals": [
+              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 后悔)"
+            ]
           },
           {
-            "title": "跌下来，补仓",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809843211.html",
-            "timestamp": "12-15 10:36",
-            "score": 22.0,
+            "title": "跑得快别后悔",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810438088.html",
+            "timestamp": "12-16 11:12",
+            "score": 30.0,
             "level": "中间派",
-            "reasoning": "帖子「跌下来，补仓...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「跑得快别后悔...」 命中1个小信号: 情绪恐慌(5分)。 综合得分30.0分， 判定为「中间派」 (置信度: low)。",
             "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": []
-          },
-          {
-            "title": "大跌小涨",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809825499.html",
-            "timestamp": "12-15 10:23",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「大跌小涨...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": -1.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
-            "key_signals": []
+            "key_signals": [
+              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 后悔)"
+            ]
+          },
+          {
+            "title": "赚了就跑了，早知道不卖压死它，又被它拉高出货了",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810429023.html",
+            "timestamp": "12-16 11:06",
+            "score": 30.0,
+            "level": "中间派",
+            "reasoning": "帖子「赚了就跑了，早知道不卖压死它，又被它拉高出货了...」 命中1个小信号: 情绪恐慌(5分)。 综合得分30.0分， 判定为「中间派」 (置信度: low)。",
+            "sentiment": 1.0,
+            "intent": "sell",
+            "intent_label": "🔴 卖出",
+            "key_signals": [
+              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 早知道)"
+            ]
           }
         ],
         "latest_posts": [
           {
-            "title": "知音还不少。TTT",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809928109.html",
-            "timestamp": "12-15 12:02",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「知音还不少。TTT...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "快卖我最近一直在吸爽",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809905632.html",
-            "timestamp": "12-15 12:00",
-            "score": 22.0,
+            "title": "0.419卖了一半，跌怕了",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810445283.html",
+            "timestamp": "12-16 11:17",
+            "score": 30.0,
             "level": "中间派",
-            "reasoning": "帖子「快卖我最近一直在吸爽...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「0.419卖了一半，跌怕了...」 命中1个小信号: 情绪恐慌(5分)。 综合得分30.0分， 判定为「中间派」 (置信度: low)。",
+            "sentiment": 0.0,
+            "intent": "sell",
+            "intent_label": "🔴 卖出",
+            "key_signals": [
+              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 怕了)"
+            ]
+          },
+          {
+            "title": "看看今天能不能过了422，那空间就打开了。",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810407172.html",
+            "timestamp": "12-16 11:16",
+            "score": 38.0,
+            "level": "偏小白",
+            "reasoning": "帖子「看看今天能不能过了422，那空间就打开了。...」 命中1个小信号: 决策依赖(7分)。 综合得分38.0分， 判定为「偏小白」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
-            "key_signals": []
+            "key_signals": [
+              "「决策依赖」请求他人替自己做投资决策（该不该/要不要/能不能） (命中: 能不能)"
+            ]
           },
           {
-            "title": "不要涨了啦，轻仓想那么多干嘛",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809903758.html",
-            "timestamp": "12-15 11:53",
+            "title": "能到0.422就出了",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810430147.html",
+            "timestamp": "12-16 11:16",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「不要涨了啦，轻仓想那么多干嘛...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「能到0.422就出了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
+            "intent": "sell",
+            "intent_label": "🔴 卖出",
             "key_signals": []
           },
           {
-            "title": "天天等着半导体给你拉红，你好意思吗",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809875466.html",
-            "timestamp": "12-15 11:41",
-            "score": 18.0,
-            "level": "偏专业",
-            "reasoning": "帖子「天天等着半导体给你拉红，你好意思吗...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "加油加油",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809904117.html",
-            "timestamp": "12-15 11:21",
+            "title": "不会是那天的半导体吧，兄弟们",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810436429.html",
+            "timestamp": "12-16 11:16",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「加油加油...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「不会是那天的半导体吧，兄弟们...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "没主力了",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809893285.html",
-            "timestamp": "12-15 11:19",
+            "title": "兄弟们坚持住！你们也会回本的！0.5之下都不要怕！反弹也会到的！",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810440128.html",
+            "timestamp": "12-16 11:16",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「没主力了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「兄弟们坚持住！你们也会回本的！0.5之下都不要怕！反弹也会到的！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "向上突破",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809903274.html",
-            "timestamp": "12-15 11:19",
+            "title": "提醒一下，明天星期四",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810443594.html",
+            "timestamp": "12-16 11:16",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「向上突破...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「提醒一下，明天星期四...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "狗都不玩",
-            "url": "https://guba.eastmoney.com/news,sh515880,1809862006.html",
-            "timestamp": "12-15 11:18",
+            "title": "起飞起飞起飞起飞起飞",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810442926.html",
+            "timestamp": "12-16 11:15",
+            "score": 26.0,
+            "level": "中间派",
+            "reasoning": "帖子「起飞起飞起飞起飞起飞...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
+            "sentiment": 1.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 起飞)"
+            ]
+          },
+          {
+            "title": "你不是海外链吗怎么比半导体强了",
+            "url": "https://guba.eastmoney.com/news,sh515880,1810422014.html",
+            "timestamp": "12-16 11:15",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「狗都不玩...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「你不是海外链吗怎么比半导体强了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -563,20 +564,20 @@
         ]
       },
       "semiconductor": {
-        "index": 17.6,
+        "index": 12.7,
         "interpretation": "🔵 极度冷清 — 小白沉默不语，可能是市场底部信号",
         "details": {
-          "total_posts": 31,
-          "valid_posts": 31,
+          "total_posts": 23,
+          "valid_posts": 23,
           "spam_posts": 0,
-          "newbie_posts": 5,
+          "newbie_posts": 4,
           "pure_newbie": 0,
-          "newbie_ratio": 16.1,
-          "avg_newbie_score": 28.4,
-          "avg_sentiment": 20.0,
+          "newbie_ratio": 17.4,
+          "avg_newbie_score": 23.0,
+          "avg_sentiment": 0.0,
           "purity_signal": 0.0,
-          "activity": 38.8,
-          "mom_buy_index": 14.5,
+          "activity": 28.7,
+          "mom_buy_index": 17.0,
           "mom_sell_index": 0.0,
           "buy_sell_ratio": 1.0,
           "buy_count": 1,
@@ -584,64 +585,50 @@
         },
         "top_newbie_posts": [
           {
-            "title": "怎么这么多小白晒成本？是怕主力不知道你们的持仓成本嘛？股市原则上，除了你自己，其",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809580799.html",
-            "timestamp": "12-15 07:17",
-            "score": 42.0,
-            "level": "偏小白",
-            "reasoning": "帖子「怎么这么多小白晒成本？是怕主力不知道你们的持仓成本嘛？股市原则上，除了你自己，其...」 命中1个小信号: 身份自述(8分)。 综合得分42.0分， 判定为「偏小白」 (置信度: low)。",
+            "title": "白酒暴跌，科技必然一飞冲天快买不然买不到了！！",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810334845.html",
+            "timestamp": "12-16 10:24",
+            "score": 26.0,
+            "level": "中间派",
+            "reasoning": "帖子「白酒暴跌，科技必然一飞冲天快买不然买不到了！！...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
             "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
+            "intent": "buy",
+            "intent_label": "🟢 买入",
             "key_signals": [
-              "「身份自述」明确自称小白/新手/刚入门/宝妈 (命中: 小白)"
+              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲)"
             ]
           },
           {
-            "title": "还得下跌吗",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809751800.html",
-            "timestamp": "12-15 10:17",
-            "score": 30.0,
+            "title": "我又卖飞了",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810445693.html",
+            "timestamp": "12-16 11:17",
+            "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「还得下跌吗...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「我又卖飞了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "起飞了，冲鸭！！！涨停今天！！",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809834942.html",
-            "timestamp": "12-15 10:46",
-            "score": 26.0,
+            "title": "赶紧买",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810344793.html",
+            "timestamp": "12-16 10:20",
+            "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「起飞了，冲鸭！！！涨停今天！！...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲, 起飞)"
-            ]
+            "reasoning": "帖子「赶紧买...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
           },
           {
             "title": "今天涨停我请各位吃雪王",
             "url": "https://guba.eastmoney.com/news,sh512480,1809825578.html",
-            "timestamp": "12-15 11:27",
+            "timestamp": "12-16 09:41",
             "score": 22.0,
             "level": "中间派",
             "reasoning": "帖子「今天涨停我请各位吃雪王...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "还是半导体牛，跌不下去",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809810216.html",
-            "timestamp": "12-15 10:25",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「还是半导体牛，跌不下去...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -650,96 +637,98 @@
         ],
         "latest_posts": [
           {
-            "title": "大资金做t玩的不亦乐乎",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809925313.html",
-            "timestamp": "12-15 11:58",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「大资金做t玩的不亦乐乎...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "title": "我又卖飞了",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810445693.html",
+            "timestamp": "12-16 11:17",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「我又卖飞了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "半导体板块在国产替代背景下可以长期看好的！",
-            "url": "https://guba.eastmoney.com/news,ussoxl,1809922775.html",
-            "timestamp": "12-15 11:51",
+            "title": "目测：托住寒武纪，才能支撑起其它优质科技个股的参考支撑价。同时彻底击碎做空大A势",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810435040.html",
+            "timestamp": "12-16 11:10",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「半导体板块在国产替代背景下可以长期看好的！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「目测：托住寒武纪，才能支撑起其它优质科技个股的参考支撑价。同时彻底击碎做空大A势...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "一个太少了，11.20拉一个大阳线，让看空的拍大腿",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809871942.html",
-            "timestamp": "12-15 11:50",
+            "title": "酒下去，全科技股民狂欢",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810430509.html",
+            "timestamp": "12-16 11:07",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「一个太少了，11.20拉一个大阳线，让看空的拍大腿...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「酒下去，全科技股民狂欢...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "拖单呢？这么快就跑了",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809912465.html",
-            "timestamp": "12-15 11:44",
+            "title": "半导体接着吃肉",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810428496.html",
+            "timestamp": "12-16 11:06",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「拖单呢？这么快就跑了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「半导体接着吃肉...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "我回白酒又被套住了，还是半导体稳，天天红",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810396769.html",
+            "timestamp": "12-16 10:50",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「我回白酒又被套住了，还是半导体稳，天天红...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "sell",
             "intent_label": "🔴 卖出",
             "key_signals": []
           },
           {
-            "title": "真有钱啊，100万手买单，护盘",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809908701.html",
-            "timestamp": "12-15 11:30",
+            "title": "我是这么操作这只ETF的，欢迎股友一起讨论",
+            "url": "https://guba.eastmoney.com/news,yyhd,1810385396.html",
+            "timestamp": "12-16 10:48",
+            "score": 0,
+            "level": "专业投资者",
+            "reasoning": "帖子「我是这么操作这只ETF的，欢迎股友一起讨论...」 命中1个专业信号: 专业术语(-5分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "「专业术语」使用PE/PB/ROE/基本面/技术面/估值等专业词汇 (命中: ETF)"
+            ]
+          },
+          {
+            "title": "该长不长就是要跌。要套人了。",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810369306.html",
+            "timestamp": "12-16 10:34",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「真有钱啊，100万手买单，护盘...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「该长不长就是要跌。要套人了。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "还不走？收到米下午准备套人了",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809896129.html",
-            "timestamp": "12-15 11:29",
+            "title": "半设都快回1了，你咋还0.8呢，半死不活的。",
+            "url": "https://guba.eastmoney.com/news,sh512480,1810308808.html",
+            "timestamp": "12-16 10:25",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「还不走？收到米下午准备套人了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "今天涨停我请各位吃雪王",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809825578.html",
-            "timestamp": "12-15 11:27",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「今天涨停我请各位吃雪王...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "诱惑，全是诱惑",
-            "url": "https://guba.eastmoney.com/news,sh512480,1809870104.html",
-            "timestamp": "12-15 11:24",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「诱惑，全是诱惑...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「半设都快回1了，你咋还0.8呢，半死不活的。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -748,291 +737,318 @@
         ]
       },
       "sp500": {
-        "index": 0.0,
+        "index": 12.7,
         "interpretation": "🔵 极度冷清 — 小白沉默不语，可能是市场底部信号",
         "details": {
-          "total_posts": 16,
-          "valid_posts": 16,
+          "total_posts": 14,
+          "valid_posts": 14,
           "spam_posts": 0,
-          "newbie_posts": 0,
+          "newbie_posts": 2,
           "pure_newbie": 0,
-          "newbie_ratio": 0.0,
-          "avg_newbie_score": 0.0,
+          "newbie_ratio": 14.3,
+          "avg_newbie_score": 28.0,
           "avg_sentiment": 0.0,
-          "purity_signal": 0,
-          "activity": 20.0,
+          "purity_signal": 0.0,
+          "activity": 17.5,
           "mom_buy_index": 0.0,
           "mom_sell_index": 0.0,
           "buy_sell_ratio": 0.0,
           "buy_count": 0,
           "sell_count": 0
         },
-        "top_newbie_posts": [],
-        "latest_posts": [
+        "top_newbie_posts": [
           {
-            "title": "一上一下钱没了",
-            "url": "https://guba.eastmoney.com/news,sh513500,1809930440.html",
-            "timestamp": "12-15 12:08",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「一上一下钱没了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "博时标普500交易型开放式指数证券投资基金溢价风险提示公告",
-            "url": "https://guba.eastmoney.com/news,sh513500,1809923845.html",
-            "timestamp": "12-15 11:47",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「博时标普500交易型开放式指数证券投资基金溢价风险提示公告...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "年底了，溢价高是正常的，很多大公司把钱放在这里，年报会做的很好看。",
-            "url": "https://guba.eastmoney.com/news,sh513500,1809917783.html",
-            "timestamp": "12-15 11:33",
-            "score": 0,
-            "level": "专业投资者",
-            "reasoning": "帖子「年底了，溢价高是正常的，很多大公司把钱放在这里，年报会做的很好看。...」 命中1个专业信号: 数据引用(-4分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
+            "title": "今天跌几个点",
+            "url": "https://guba.eastmoney.com/news,sh513500,1810296854.html",
+            "timestamp": "12-16 09:48",
+            "score": 34.0,
+            "level": "中间派",
+            "reasoning": "帖子「今天跌几个点...」 命中1个小信号: 短期思维(3分)。 标题极短+情绪化，典型小白特征 综合得分34.0分， 判定为「中间派」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
-              "「数据引用」引用具体数据/财报/宏观经济指标 (命中: 年报)"
+              "「短期思维」关注明天/后天/今天涨跌，非长期视角 (命中: 今天跌)"
             ]
           },
           {
-            "title": "QDII额度还没下来吗？啥时候放额度呢，就不能多给点额度啊",
-            "url": "https://guba.eastmoney.com/news,sh513500,1809877494.html",
-            "timestamp": "12-15 11:14",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「QDII额度还没下来吗？啥时候放额度呢，就不能多给点额度啊...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "title": "走了，你们买吧！",
+            "url": "https://guba.eastmoney.com/news,sh513500,1810380310.html",
+            "timestamp": "12-16 10:31",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「走了，你们买吧！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
-          },
+          }
+        ],
+        "latest_posts": [
           {
-            "title": "反正资本就是不让普通人捡便宜筹码，你觉得标普跌了，想来捞底，结果先涨溢价，爱买不",
-            "url": "https://guba.eastmoney.com/news,sh513500,1809896951.html",
-            "timestamp": "12-15 11:12",
+            "title": "标普一年7%，溢价14%一买两年先亏没了",
+            "url": "https://guba.eastmoney.com/news,sh513500,1809968152.html",
+            "timestamp": "12-16 11:16",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「反正资本就是不让普通人捡便宜筹码，你觉得标普跌了，想来捞底，结果先涨溢价，爱买不...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "溢价牛批",
-            "url": "https://guba.eastmoney.com/news,sh513500,1809879000.html",
-            "timestamp": "12-15 10:57",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「溢价牛批...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "溢价太恐怖了，看来要暴跌一次才能到位",
-            "url": "https://guba.eastmoney.com/news,sh513500,1809851735.html",
-            "timestamp": "12-15 10:38",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「溢价太恐怖了，看来要暴跌一次才能到位...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「标普一年7%，溢价14%一买两年先亏没了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": -1.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "跟风晒一下我的ETF操作",
-            "url": "https://guba.eastmoney.com/news,yyhd,1809817457.html",
-            "timestamp": "12-15 10:15",
+            "title": "标普的溢价玩这么高真的好吗这是想等美股起来在平滑溢价？",
+            "url": "https://guba.eastmoney.com/news,sh513500,1810437371.html",
+            "timestamp": "12-16 11:11",
+            "score": 18.0,
+            "level": "偏专业",
+            "reasoning": "帖子「标普的溢价玩这么高真的好吗这是想等美股起来在平滑溢价？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "杀猪盘",
+            "url": "https://guba.eastmoney.com/news,sh513500,1810414035.html",
+            "timestamp": "12-16 10:55",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「杀猪盘...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "这是我的实盘战绩，欢迎前来PK！",
+            "url": "https://guba.eastmoney.com/news,yyhd,1810396474.html",
+            "timestamp": "12-16 10:42",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「这是我的实盘战绩，欢迎前来PK！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "16.19%的溢价，这么夸张，跑路算了不敢持有了。这明显有问题了。",
+            "url": "https://guba.eastmoney.com/news,sh513500,1810352423.html",
+            "timestamp": "12-16 10:39",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「16.19%的溢价，这么夸张，跑路算了不敢持有了。这明显有问题了。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "走了，你们买吧！",
+            "url": "https://guba.eastmoney.com/news,sh513500,1810380310.html",
+            "timestamp": "12-16 10:31",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「走了，你们买吧！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "我是这么操作这只ETF的，欢迎股友一起讨论",
+            "url": "https://guba.eastmoney.com/news,yyhd,1810326575.html",
+            "timestamp": "12-16 10:02",
             "score": 0,
             "level": "专业投资者",
-            "reasoning": "帖子「跟风晒一下我的ETF操作...」 命中1个专业信号: 专业术语(-5分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
+            "reasoning": "帖子「我是这么操作这只ETF的，欢迎股友一起讨论...」 命中1个专业信号: 专业术语(-5分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
               "「专业术语」使用PE/PB/ROE/基本面/技术面/估值等专业词汇 (命中: ETF)"
             ]
+          },
+          {
+            "title": "什么时候自由落体呢。",
+            "url": "https://guba.eastmoney.com/news,sh513500,1810304336.html",
+            "timestamp": "12-16 09:52",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「什么时候自由落体呢。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
           }
         ]
       },
       "bank": {
-        "index": 27.0,
+        "index": 21.7,
         "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
         "details": {
-          "total_posts": 22,
-          "valid_posts": 22,
+          "total_posts": 26,
+          "valid_posts": 26,
           "spam_posts": 0,
-          "newbie_posts": 3,
+          "newbie_posts": 4,
           "pure_newbie": 0,
-          "newbie_ratio": 13.6,
-          "avg_newbie_score": 32.7,
-          "avg_sentiment": 66.7,
+          "newbie_ratio": 15.4,
+          "avg_newbie_score": 22.0,
+          "avg_sentiment": 50.0,
           "purity_signal": 0.0,
-          "activity": 27.5,
-          "mom_buy_index": 58.3,
-          "mom_sell_index": 0.0,
-          "buy_sell_ratio": 3.0,
-          "buy_count": 3,
-          "sell_count": 0
+          "activity": 32.5,
+          "mom_buy_index": 0.0,
+          "mom_sell_index": 17.0,
+          "buy_sell_ratio": 0.0,
+          "buy_count": 0,
+          "sell_count": 1
         },
         "top_newbie_posts": [
           {
-            "title": "来黑子说话呀无脑梭哈就完了昨天还在嘲讽我笑死躺着赚钱就行",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809737546.html",
-            "timestamp": "12-15 11:13",
-            "score": 46.0,
-            "level": "偏小白",
-            "reasoning": "帖子「来黑子说话呀无脑梭哈就完了昨天还在嘲讽我笑死躺着赚钱就行...」 命中2个小信号: 情绪恐慌(5分), 过度乐观(4分)。 综合得分46.0分， 判定为「偏小白」 (置信度: medium)。",
+            "title": "幸亏卖了幸亏卖了",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810443206.html",
+            "timestamp": "12-16 11:15",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「幸亏卖了幸亏卖了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": -1.0,
+            "intent": "sell",
+            "intent_label": "🔴 卖出",
+            "key_signals": []
+          },
+          {
+            "title": "低估你了啊，早上卖早了",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810382805.html",
+            "timestamp": "12-16 11:10",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「低估你了啊，早上卖早了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 完了)",
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 梭哈)"
-            ]
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
           },
           {
-            "title": "银行宝宝加油冲",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809733098.html",
-            "timestamp": "12-15 10:39",
-            "score": 26.0,
+            "title": "银行宝宝加油涨",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810378036.html",
+            "timestamp": "12-16 10:31",
+            "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「银行宝宝加油冲...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲)"
-            ]
+            "reasoning": "帖子「银行宝宝加油涨...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
           },
           {
-            "title": "准备起飞，已经满仓抄底了",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809726392.html",
-            "timestamp": "12-15 09:38",
-            "score": 26.0,
+            "title": "美银行大跌，你咋回事",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810295296.html",
+            "timestamp": "12-16 10:02",
+            "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「准备起飞，已经满仓抄底了...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 起飞)"
-            ]
+            "reasoning": "帖子「美银行大跌，你咋回事...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": -1.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
           }
         ],
         "latest_posts": [
           {
-            "title": "券商保险银行没动，上午盘中拉红，下午都得跳水",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809888513.html",
-            "timestamp": "12-15 12:03",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「券商保险银行没动，上午盘中拉红，下午都得跳水...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "title": "幸亏卖了幸亏卖了",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810443206.html",
+            "timestamp": "12-16 11:15",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「幸亏卖了幸亏卖了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": -1.0,
+            "intent": "sell",
+            "intent_label": "🔴 卖出",
+            "key_signals": []
+          },
+          {
+            "title": "低估你了啊，早上卖早了",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810382805.html",
+            "timestamp": "12-16 11:10",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「低估你了啊，早上卖早了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "915的本还有希望么",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809918180.html",
-            "timestamp": "12-15 11:34",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「915的本还有希望么...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "先买十万国债，把生活费留下再说",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809910596.html",
-            "timestamp": "12-15 11:30",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「先买十万国债，把生活费留下再说...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "这是我的ETF持仓，欢迎前来交流~",
-            "url": "https://guba.eastmoney.com/news,yyhd,1809902879.html",
-            "timestamp": "12-15 11:25",
+            "title": "加息周期，风险资产难",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810421961.html",
+            "timestamp": "12-16 11:01",
             "score": 0,
             "level": "专业投资者",
-            "reasoning": "帖子「这是我的ETF持仓，欢迎前来交流~...」 命中1个专业信号: 专业术语(-5分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
+            "reasoning": "帖子「加息周期，风险资产难...」 命中1个专业信号: 数据引用(-4分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": [
-              "「专业术语」使用PE/PB/ROE/基本面/技术面/估值等专业词汇 (命中: ETF)"
+              "「数据引用」引用具体数据/财报/宏观经济指标 (命中: 加息)"
             ]
           },
           {
-            "title": "主力不走科技就没有20cm",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809897020.html",
-            "timestamp": "12-15 11:18",
+            "title": "银行大级别的调整即将到来，半年内会腰斩",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810403737.html",
+            "timestamp": "12-16 10:54",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「主力不走科技就没有20cm...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「银行大级别的调整即将到来，半年内会腰斩...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "来黑子说话呀无脑梭哈就完了昨天还在嘲讽我笑死躺着赚钱就行",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809737546.html",
-            "timestamp": "12-15 11:13",
-            "score": 46.0,
-            "level": "偏小白",
-            "reasoning": "帖子「来黑子说话呀无脑梭哈就完了昨天还在嘲讽我笑死躺着赚钱就行...」 命中2个小信号: 情绪恐慌(5分), 过度乐观(4分)。 综合得分46.0分， 判定为「偏小白」 (置信度: medium)。",
-            "sentiment": 0.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 完了)",
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 梭哈)"
-            ]
-          },
-          {
-            "title": "满仓抄底，赚麻了，银伟达再次伟大",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809745893.html",
-            "timestamp": "12-15 11:10",
+            "title": "毒瘤",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810396489.html",
+            "timestamp": "12-16 10:50",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「满仓抄底，赚麻了，银伟达再次伟大...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
+            "reasoning": "帖子「毒瘤...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "怎么还在磨啊",
-            "url": "https://guba.eastmoney.com/news,sh512800,1809823068.html",
-            "timestamp": "12-15 11:02",
+            "title": "都怕高，避险都不敢来",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810380556.html",
+            "timestamp": "12-16 10:42",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「怎么还在磨啊...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「都怕高，避险都不敢来...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "银行宝宝加油涨",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810378036.html",
+            "timestamp": "12-16 10:31",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「银行宝宝加油涨...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "磨了这么久该修复了",
+            "url": "https://guba.eastmoney.com/news,sh512800,1810377940.html",
+            "timestamp": "12-16 10:30",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「磨了这么久该修复了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -1041,109 +1057,33 @@
         ]
       },
       "baijiu": {
-        "index": 20.5,
-        "interpretation": "🟢 正常区间 — 小白参与度适中，无需特别操作",
+        "index": 13.8,
+        "interpretation": "🔵 极度冷清 — 小白沉默不语，可能是市场底部信号",
         "details": {
-          "total_posts": 45,
-          "valid_posts": 45,
+          "total_posts": 46,
+          "valid_posts": 46,
           "spam_posts": 0,
-          "newbie_posts": 8,
+          "newbie_posts": 5,
           "pure_newbie": 0,
-          "newbie_ratio": 17.8,
-          "avg_newbie_score": 23.5,
-          "avg_sentiment": 37.5,
+          "newbie_ratio": 10.9,
+          "avg_newbie_score": 22.0,
+          "avg_sentiment": 20.0,
           "purity_signal": 0.0,
-          "activity": 56.2,
-          "mom_buy_index": 10.5,
+          "activity": 57.5,
+          "mom_buy_index": 0.0,
           "mom_sell_index": 0.0,
-          "buy_sell_ratio": 1.0,
-          "buy_count": 1,
+          "buy_sell_ratio": 0.0,
+          "buy_count": 0,
           "sell_count": 0
         },
         "top_newbie_posts": [
           {
-            "title": "卖完了，0.479走完了",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809889066.html",
-            "timestamp": "12-15 11:16",
-            "score": 30.0,
-            "level": "中间派",
-            "reasoning": "帖子「卖完了，0.479走完了...」 命中1个小信号: 情绪恐慌(5分)。 综合得分30.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": -1.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": [
-              "「情绪恐慌」表达明显的恐惧/焦虑/后悔情绪 (命中: 完了)"
-            ]
-          },
-          {
-            "title": "下雪利好白酒，下雪天适合在家里喝酒，冲冲冲！",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809773333.html",
-            "timestamp": "12-15 09:57",
-            "score": 26.0,
-            "level": "中间派",
-            "reasoning": "帖子「下雪利好白酒，下雪天适合在家里喝酒，冲冲冲！...」 命中1个小信号: 过度乐观(4分)。 综合得分26.0分， 判定为「中间派」 (置信度: low)。",
-            "sentiment": 1.0,
-            "intent": "buy",
-            "intent_label": "🟢 买入",
-            "key_signals": [
-              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲)"
-            ]
-          },
-          {
-            "title": "亏钱一股不卖",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809919843.html",
-            "timestamp": "12-15 11:37",
+            "title": "开始一段下跌模式了",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810425380.html",
+            "timestamp": "12-16 11:11",
             "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「亏钱一股不卖...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": -1.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "我在会稽山里面吃跌停",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809795652.html",
-            "timestamp": "12-15 10:18",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「我在会稽山里面吃跌停...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "消费扛大旗，涨停一下",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809753965.html",
-            "timestamp": "12-15 09:54",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「消费扛大旗，涨停一下...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "涨那么多了随时",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809738254.html",
-            "timestamp": "12-15 09:48",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「涨那么多了随时...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "买不了啥。涨到最高了都",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809726816.html",
-            "timestamp": "12-15 09:46",
-            "score": 22.0,
-            "level": "中间派",
-            "reasoning": "帖子「买不了啥。涨到最高了都...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「开始一段下跌模式了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -1152,10 +1092,46 @@
           {
             "title": "后知后觉就涨了",
             "url": "https://guba.eastmoney.com/news,sh512690,1806394698.html",
-            "timestamp": "12-15 00:28",
+            "timestamp": "12-16 11:11",
             "score": 22.0,
             "level": "中间派",
             "reasoning": "帖子「后知后觉就涨了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "又是暴跌的一天",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810344243.html",
+            "timestamp": "12-16 10:15",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「又是暴跌的一天...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": -1.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "现在卖掉还来得及",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810322318.html",
+            "timestamp": "12-16 10:02",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「现在卖掉还来得及...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "大盘跌买酒稳稳的幸福",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810268110.html",
+            "timestamp": "12-16 09:43",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「大盘跌买酒稳稳的幸福...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
@@ -1164,221 +1140,249 @@
         ],
         "latest_posts": [
           {
-            "title": "全部清仓了，等跌到0.378再少部分建仓",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809920383.html",
-            "timestamp": "12-15 12:01",
+            "title": "除非今天收回去，不然上不去了，都在吹白酒反弹几十个点，古井贡汾酒茅台大涨多少，阶",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810365472.html",
+            "timestamp": "12-16 11:15",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「全部清仓了，等跌到0.378再少部分建仓...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「除非今天收回去，不然上不去了，都在吹白酒反弹几十个点，古井贡汾酒茅台大涨多少，阶...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "昨天0.490全部清仓25点盈利心情特别的好不要贪赖就好",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809926779.html",
-            "timestamp": "12-15 11:56",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「昨天0.490全部清仓25点盈利心情特别的好不要贪赖就好...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 1.0,
-            "intent": "sell",
-            "intent_label": "🔴 卖出",
-            "key_signals": []
-          },
-          {
-            "title": "都来这里吃面，吃面的不是我的学生朋友",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809854224.html",
-            "timestamp": "12-15 11:49",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「都来这里吃面，吃面的不是我的学生朋友...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "亏钱一股不卖",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809919843.html",
-            "timestamp": "12-15 11:37",
+            "title": "开始一段下跌模式了",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810425380.html",
+            "timestamp": "12-16 11:11",
             "score": 22.0,
             "level": "中间派",
-            "reasoning": "帖子「亏钱一股不卖...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
-            "sentiment": -1.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": []
-          },
-          {
-            "title": "钱太少，拉科技，就卖白酒",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809897370.html",
-            "timestamp": "12-15 11:37",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「钱太少，拉科技，就卖白酒...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「开始一段下跌模式了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "今日开仓豆粕159985价142，看今天吃的到嘎嘎没",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809914026.html",
-            "timestamp": "12-15 11:30",
-            "score": 10.0,
-            "level": "偏专业",
-            "reasoning": "帖子「今日开仓豆粕159985价142，看今天吃的到嘎嘎没...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "title": "后知后觉就涨了",
+            "url": "https://guba.eastmoney.com/news,sh512690,1806394698.html",
+            "timestamp": "12-16 11:11",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「后知后觉就涨了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "收手吧阿祖，白酒有回调迹象",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809910759.html",
-            "timestamp": "12-15 11:28",
+            "title": "市场起伏不定，红利可作为组合压舱石，对冲板块波动。",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810435205.html",
+            "timestamp": "12-16 11:10",
+            "score": 13.2,
+            "level": "偏专业",
+            "reasoning": "帖子「市场起伏不定，红利可作为组合压舱石，对冲板块波动。...」 命中1个小信号: 过度乐观(4分)。 命中1个专业信号: 策略思维(-4分)。 综合得分13.2分， 判定为「偏专业」 (置信度: medium)。",
+            "sentiment": 1.0,
+            "intent": "buy",
+            "intent_label": "🟢 买入",
+            "key_signals": [
+              "「过度乐观」非理性乐观（梭哈/稳赚/必涨/躺赚） (命中: 冲)",
+              "「策略思维」讨论定投/仓位/分散/对冲/止损等策略 (命中: 对冲)"
+            ]
+          },
+          {
+            "title": "现在还可以卖出后面又会跌的让人难受的大家果断买出吧不要犹豫了",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810429497.html",
+            "timestamp": "12-16 11:07",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「收手吧阿祖，白酒有回调迹象...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「现在还可以卖出后面又会跌的让人难受的大家果断买出吧不要犹豫了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "奈斯",
-            "url": "https://guba.eastmoney.com/news,sh512690,1809911343.html",
-            "timestamp": "12-15 11:27",
+            "title": "重新回0.45了",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810424652.html",
+            "timestamp": "12-16 11:03",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「奈斯...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「重新回0.45了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
+          },
+          {
+            "title": "又没了，今年回本无望",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810413952.html",
+            "timestamp": "12-16 11:00",
+            "score": 10.0,
+            "level": "偏专业",
+            "reasoning": "帖子「又没了，今年回本无望...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "$酒ETF鹏华(SH512690)$",
+            "url": "https://guba.eastmoney.com/news,sh512690,1810350382.html",
+            "timestamp": "12-16 10:58",
+            "score": 0,
+            "level": "专业投资者",
+            "reasoning": "帖子「$酒ETF鹏华(SH512690)$...」 命中1个专业信号: 专业术语(-5分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": [
+              "「专业术语」使用PE/PB/ROE/基本面/技术面/估值等专业词汇 (命中: ETF)"
+            ]
           }
         ]
       },
       "hs300": {
-        "index": 0.0,
+        "index": 9.7,
         "interpretation": "🔵 极度冷清 — 小白沉默不语，可能是市场底部信号",
         "details": {
-          "total_posts": 23,
-          "valid_posts": 23,
+          "total_posts": 25,
+          "valid_posts": 25,
           "spam_posts": 0,
-          "newbie_posts": 0,
+          "newbie_posts": 2,
           "pure_newbie": 0,
-          "newbie_ratio": 0.0,
-          "avg_newbie_score": 0.0,
+          "newbie_ratio": 8.0,
+          "avg_newbie_score": 26.0,
           "avg_sentiment": 0.0,
-          "purity_signal": 0,
-          "activity": 28.7,
+          "purity_signal": 0.0,
+          "activity": 31.2,
           "mom_buy_index": 0.0,
           "mom_sell_index": 0.0,
           "buy_sell_ratio": 0.0,
           "buy_count": 0,
           "sell_count": 0
         },
-        "top_newbie_posts": [],
+        "top_newbie_posts": [
+          {
+            "title": "为什么要买这么多茅台？",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810358886.html",
+            "timestamp": "12-16 10:35",
+            "score": 30.0,
+            "level": "中间派",
+            "reasoning": "帖子「为什么要买这么多茅台？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "横久必跌",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810257342.html",
+            "timestamp": "12-16 09:58",
+            "score": 22.0,
+            "level": "中间派",
+            "reasoning": "帖子「横久必跌...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          }
+        ],
         "latest_posts": [
           {
-            "title": "指数基金费率0.15%和0.5%：10万放10年差6810元",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809926424.html",
-            "timestamp": "12-15 11:55",
+            "title": "大哥:雄起一次，打爆空头",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810438015.html",
+            "timestamp": "12-16 11:16",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「指数基金费率0.15%和0.5%：10万放10年差6810元...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「大哥:雄起一次，打爆空头...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "大哥托底意愿还是很足的",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809878854.html",
-            "timestamp": "12-15 11:47",
+            "title": "看到你这要死不活的，真可气啊",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810417850.html",
+            "timestamp": "12-16 11:01",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「大哥托底意愿还是很足的...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「看到你这要死不活的，真可气啊...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "有没有懂的老铁们解释一下？为什么现在中际旭创的持仓还是第一？？",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809858095.html",
-            "timestamp": "12-15 11:41",
-            "score": 18.0,
+            "title": "就是不断的小阳线，希望这次不要再一锅端就行。",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810414819.html",
+            "timestamp": "12-16 10:56",
+            "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「有没有懂的老铁们解释一下？为什么现在中际旭创的持仓还是第一？？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「就是不断的小阳线，希望这次不要再一锅端就行。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "缩量轮动，扶不起的a股",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809908659.html",
-            "timestamp": "12-15 11:37",
-            "score": 0,
-            "level": "专业投资者",
-            "reasoning": "帖子「缩量轮动，扶不起的a股...」 命中1个专业信号: 策略思维(-4分)。 综合得分0分， 判定为「专业投资者」 (置信度: low)。",
-            "sentiment": 0.0,
-            "intent": "neutral",
-            "intent_label": "⚪ 观望",
-            "key_signals": [
-              "「策略思维」讨论定投/仓位/分散/对冲/止损等策略 (命中: 轮动)"
-            ]
-          },
-          {
-            "title": "收割韭菜的时候到了",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809903065.html",
-            "timestamp": "12-15 11:27",
+            "title": "旺队不可信，最近清仓",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810414810.html",
+            "timestamp": "12-16 10:56",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「收割韭菜的时候到了...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「旺队不可信，最近清仓...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "sell",
             "intent_label": "🔴 卖出",
             "key_signals": []
           },
           {
-            "title": "国家队又大量买进了，护盘有功啊！",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809745867.html",
-            "timestamp": "12-15 11:18",
+            "title": "看到国家队的态度了，",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810403582.html",
+            "timestamp": "12-16 10:51",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「国家队又大量买进了，护盘有功啊！...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「看到国家队的态度了，...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "瞎搞。",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809872934.html",
-            "timestamp": "12-15 11:08",
+            "title": "你别想出一碗粉的钱来吃两碗粉，出点力好不好嘛",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810390285.html",
+            "timestamp": "12-16 10:47",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「瞎搞。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「你别想出一碗粉的钱来吃两碗粉，出点力好不好嘛...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
             "intent": "neutral",
             "intent_label": "⚪ 观望",
             "key_signals": []
           },
           {
-            "title": "望狗拉高又多疯狂出货",
-            "url": "https://guba.eastmoney.com/news,sh510300,1809867956.html",
-            "timestamp": "12-15 10:52",
+            "title": "不可能永远不上不下，迟早得来个大的。",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810359497.html",
+            "timestamp": "12-16 10:38",
             "score": 10.0,
             "level": "偏专业",
-            "reasoning": "帖子「望狗拉高又多疯狂出货...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "reasoning": "帖子「不可能永远不上不下，迟早得来个大的。...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
             "sentiment": 0.0,
-            "intent": "sell",
-            "intent_label": "🔴 卖出",
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
+            "key_signals": []
+          },
+          {
+            "title": "为什么要买这么多茅台？",
+            "url": "https://guba.eastmoney.com/news,sh510300,1810358886.html",
+            "timestamp": "12-16 10:35",
+            "score": 30.0,
+            "level": "中间派",
+            "reasoning": "帖子「为什么要买这么多茅台？...」 未命中明确的信号词，内容较短或信息不足。 根据有限信息判定为中间派。",
+            "sentiment": 0.0,
+            "intent": "neutral",
+            "intent_label": "⚪ 观望",
             "key_signals": []
           }
         ]
@@ -1392,12 +1396,8 @@
         "index": 26.5
       },
       {
-        "date": "2026-12-07",
-        "index": 11.1
-      },
-      {
         "date": "2026-12-08",
-        "index": 19.8
+        "index": 0.0
       },
       {
         "date": "2026-12-09",
@@ -1409,15 +1409,19 @@
       },
       {
         "date": "2026-12-11",
-        "index": 18.2
+        "index": 17.7
       },
       {
         "date": "2026-12-14",
-        "index": 16.2
+        "index": 21.8
       },
       {
         "date": "2026-12-15",
-        "index": 13.1
+        "index": 16.4
+      },
+      {
+        "date": "2026-12-16",
+        "index": 24.6
       }
     ],
     "gold": [
@@ -1435,23 +1439,67 @@
       },
       {
         "date": "2026-12-04",
-        "index": 25.7
+        "index": 0.0
       },
       {
         "date": "2026-12-07",
-        "index": 17.7
+        "index": 15.0
       },
       {
         "date": "2026-12-08",
-        "index": 20.7
+        "index": 22.1
       },
       {
         "date": "2026-12-09",
-        "index": 14.9
+        "index": 17.0
       },
       {
         "date": "2026-12-10",
-        "index": 27.6
+        "index": 25.8
+      },
+      {
+        "date": "2026-12-11",
+        "index": 22.2
+      },
+      {
+        "date": "2026-12-14",
+        "index": 7.9
+      },
+      {
+        "date": "2026-12-15",
+        "index": 18.8
+      },
+      {
+        "date": "2026-12-16",
+        "index": 0.0
+      }
+    ],
+    "cpo": [
+      {
+        "date": "2026-12-11",
+        "index": 28.2
+      },
+      {
+        "date": "2026-12-14",
+        "index": 21.3
+      },
+      {
+        "date": "2026-12-15",
+        "index": 20.1
+      },
+      {
+        "date": "2026-12-16",
+        "index": 19.2
+      }
+    ],
+    "semiconductor": [
+      {
+        "date": "2026-12-09",
+        "index": 23.0
+      },
+      {
+        "date": "2026-12-10",
+        "index": 20.9
       },
       {
         "date": "2026-12-11",
@@ -1459,58 +1507,18 @@
       },
       {
         "date": "2026-12-14",
-        "index": 20.2
+        "index": 13.8
       },
       {
         "date": "2026-12-15",
-        "index": 28.5
-      }
-    ],
-    "cpo": [
-      {
-        "date": "2026-12-11",
-        "index": 22.2
+        "index": 21.0
       },
       {
-        "date": "2026-12-14",
-        "index": 21.2
-      },
-      {
-        "date": "2026-12-15",
-        "index": 17.3
-      }
-    ],
-    "semiconductor": [
-      {
-        "date": "2026-12-08",
-        "index": 15.8
-      },
-      {
-        "date": "2026-12-09",
-        "index": 24.0
-      },
-      {
-        "date": "2026-12-10",
-        "index": 20.6
-      },
-      {
-        "date": "2026-12-11",
-        "index": 23.2
-      },
-      {
-        "date": "2026-12-14",
-        "index": 19.5
-      },
-      {
-        "date": "2026-12-15",
-        "index": 17.6
+        "date": "2026-12-16",
+        "index": 12.7
       }
     ],
     "sp500": [
-      {
-        "date": "2026-11-04",
-        "index": 0.0
-      },
       {
         "date": "2026-11-05",
         "index": 0.0
@@ -1565,7 +1573,7 @@
       },
       {
         "date": "2026-11-24",
-        "index": 21.4
+        "index": 21.1
       },
       {
         "date": "2026-11-25",
@@ -1597,7 +1605,7 @@
       },
       {
         "date": "2026-12-04",
-        "index": 0.0
+        "index": 8.6
       },
       {
         "date": "2026-12-07",
@@ -1605,7 +1613,7 @@
       },
       {
         "date": "2026-12-08",
-        "index": 7.2
+        "index": 7.5
       },
       {
         "date": "2026-12-09",
@@ -1617,15 +1625,19 @@
       },
       {
         "date": "2026-12-11",
-        "index": 10.8
+        "index": 10.7
       },
       {
         "date": "2026-12-14",
-        "index": 11.5
+        "index": 7.4
       },
       {
         "date": "2026-12-15",
-        "index": 0.0
+        "index": 11.5
+      },
+      {
+        "date": "2026-12-16",
+        "index": 12.7
       }
     ],
     "bank": [
@@ -1651,7 +1663,7 @@
       },
       {
         "date": "2026-12-04",
-        "index": 16.0
+        "index": 21.8
       },
       {
         "date": "2026-12-07",
@@ -1663,23 +1675,27 @@
       },
       {
         "date": "2026-12-09",
-        "index": 14.1
+        "index": 14.8
       },
       {
         "date": "2026-12-10",
-        "index": 20.6
+        "index": 17.3
       },
       {
         "date": "2026-12-11",
-        "index": 19.1
+        "index": 19.2
       },
       {
         "date": "2026-12-14",
-        "index": 18.8
+        "index": 28.5
       },
       {
         "date": "2026-12-15",
-        "index": 27.0
+        "index": 19.9
+      },
+      {
+        "date": "2026-12-16",
+        "index": 21.7
       }
     ],
     "baijiu": [
@@ -1692,34 +1708,34 @@
         "index": 29.0
       },
       {
-        "date": "2026-12-09",
-        "index": 8.2
-      },
-      {
         "date": "2026-12-10",
-        "index": 20.2
+        "index": 22.0
       },
       {
         "date": "2026-12-11",
-        "index": 14.9
+        "index": 15.0
       },
       {
         "date": "2026-12-14",
-        "index": 18.1
+        "index": 16.2
       },
       {
         "date": "2026-12-15",
-        "index": 20.5
+        "index": 18.3
+      },
+      {
+        "date": "2026-12-16",
+        "index": 13.8
       }
     ],
     "hs300": [
       {
         "date": "2026-12-07",
-        "index": 11.5
+        "index": 13.3
       },
       {
         "date": "2026-12-08",
-        "index": 9.5
+        "index": 9.7
       },
       {
         "date": "2026-12-09",
@@ -1727,29 +1743,29 @@
       },
       {
         "date": "2026-12-10",
-        "index": 27.7
+        "index": 27.6
       },
       {
         "date": "2026-12-11",
-        "index": 15.7
+        "index": 15.6
       },
       {
         "date": "2026-12-14",
-        "index": 11.8
+        "index": 13.6
       },
       {
         "date": "2026-12-15",
-        "index": 0.0
+        "index": 13.4
+      },
+      {
+        "date": "2026-12-16",
+        "index": 9.7
       }
     ]
   },
-  "record_count": 165,
+  "record_count": 166,
   "etf_prices": {
     "nasdaq": [
-      {
-        "date": "2026-09-14",
-        "close": 2.191
-      },
       {
         "date": "2026-09-15",
         "close": 2.196
@@ -1988,14 +2004,14 @@
       },
       {
         "date": "2026-12-15",
+        "close": 2.09
+      },
+      {
+        "date": "2026-12-16",
         "close": 2.08
       }
     ],
     "gold": [
-      {
-        "date": "2026-09-14",
-        "close": 8.875
-      },
       {
         "date": "2026-09-15",
         "close": 8.829
@@ -2234,14 +2250,14 @@
       },
       {
         "date": "2026-12-15",
-        "close": 7.56
+        "close": 7.563
+      },
+      {
+        "date": "2026-12-16",
+        "close": 7.57
       }
     ],
     "cpo": [
-      {
-        "date": "2026-09-14",
-        "close": 0.657
-      },
       {
         "date": "2026-09-15",
         "close": 0.653
@@ -2480,14 +2496,14 @@
       },
       {
         "date": "2026-12-15",
-        "close": 0.4
+        "close": 0.409
+      },
+      {
+        "date": "2026-12-16",
+        "close": 0.42
       }
     ],
     "semiconductor": [
-      {
-        "date": "2026-09-14",
-        "close": 0.947
-      },
       {
         "date": "2026-09-15",
         "close": 0.964
@@ -2726,14 +2742,14 @@
       },
       {
         "date": "2026-12-15",
-        "close": 0.8
+        "close": 0.808
+      },
+      {
+        "date": "2026-12-16",
+        "close": 0.82
       }
     ],
     "sp500": [
-      {
-        "date": "2026-09-14",
-        "close": 2.656
-      },
       {
         "date": "2026-09-15",
         "close": 2.64
@@ -2972,14 +2988,14 @@
       },
       {
         "date": "2026-12-15",
-        "close": 2.53
+        "close": 2.54
+      },
+      {
+        "date": "2026-12-16",
+        "close": 2.52
       }
     ],
     "bank": [
-      {
-        "date": "2026-09-14",
-        "close": 0.856
-      },
       {
         "date": "2026-09-15",
         "close": 0.843
@@ -3218,14 +3234,14 @@
       },
       {
         "date": "2026-12-15",
-        "close": 0.9
+        "close": 0.892
+      },
+      {
+        "date": "2026-12-16",
+        "close": 0.89
       }
     ],
     "baijiu": [
-      {
-        "date": "2026-09-14",
-        "close": 0.412
-      },
       {
         "date": "2026-09-15",
         "close": 0.41
@@ -3464,14 +3480,14 @@
       },
       {
         "date": "2026-12-15",
-        "close": 0.48
+        "close": 0.476
+      },
+      {
+        "date": "2026-12-16",
+        "close": 0.47
       }
     ],
     "hs300": [
-      {
-        "date": "2026-09-14",
-        "close": 4.552
-      },
       {
         "date": "2026-09-15",
         "close": 4.523
@@ -3710,7 +3726,11 @@
       },
       {
         "date": "2026-12-15",
-        "close": 4.06
+        "close": 4.065
+      },
+      {
+        "date": "2026-12-16",
+        "close": 4.08
       }
     ]
   }
